@@ -1,0 +1,33 @@
+a. Overzicht van alle reizen die een klant gemaakt hebt? Handig voor aanbieden van een
+nieuwe reisprogramma
+
+SELECT t1.*, t3.*  
+FROM reis.klant AS t1
+INNER JOIN reis.boeking AS t2
+ON t1.Klantnr = t2.Klantnr
+INNER JOIN reis.reis AS t3
+ON t2.Reisnr = t3.Reisnr
+WHERE t1.Klantnr = 5;
+
+
+b. Wie is allemaal op een bepaalde bestemming geweest? Handig voor reclamedoeleinden
+
+SELECT t4.*, t2.Reisnr, t1.*
+FROM reis.bestemming AS t1
+INNER JOIN reis.reis AS t2
+ON t2.Bestemmingcode = t1.Bestemmingcode
+INNER JOIN reis.boeking AS t3
+ON t2.Reisnr = t3.Reisnr
+INNER JOIN reis.klant AS t4
+ON t3.Klantnr =t4.Klantnr
+WHERE t1.Bestemmingcode = 'RABAT';
+
+
+c. Wie gaat er met een bepaalde reis mee? (handig voor de buschauffeur)
+SELECT t1.Reisnr, t3.*, t1.Vertrekdatum, t1.Aantal_dagen
+FROM reis.reis AS t1
+INNER JOIN reis.boeking AS t2
+ON t2.Reisnr = t1.Reisnr
+INNER JOIN reis.klant AS t3
+ON t3.Klantnr = t2.Klantnr
+WHERE t1.Reisnr = '21';

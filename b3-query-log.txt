@@ -1,0 +1,22 @@
+B3 query log - 2026-12-12T17:42:33.4901785+01:00
+runner pwsh 7.7.1
+target: mysql container (project b3) db=reis
+
+=== queries.sql ===
+mysql: [Warning] Using a password on the command line interface can be insecure.
+Klantnr	Naam	Boekingnr	Boekdatum	Reisnr	Bestemmingcode	Vertrekdatum	Aantal_dagen	Prijs_per_persoon
+5	Pieterman K.	4	2018-11-17	9	TANGE	2019-05-24	23	1825.00
+5	Pieterman K.	8	2018-11-16	21	BANGK	2019-05-10	22	2697.00
+Klantnr	Naam	Woonplaats	Reisnr
+22	Jaggers S.	Rotterdam	17
+10	Jansen W.A.J.	Gameren	17
+3	Wubben P.F	Rotterdam	8
+Reisnr	Vertrekdatum	Aantal_dagen	Klantnr	Naam	Adres	Postcode	Woonplaats
+21	2019-05-10	22	5	Pieterman K.	De wouden 93	9405 HC	Assen
+21	2019-05-10	22	20	Jansen J.	Buitenbrinkweg 54	3853 LX	Ermelo
+21	2019-05-10	22	17	Diepenhorst K.C.	Gemeenlandsedijk 4	3216 AG	Abbenbroek
+
+=== row counts ===
+mysql: [Warning] Using a password on the command line interface can be insecure.
+bestemming	klant	reis	boeking
+57	22	28	23
