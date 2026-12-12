@@ -4,6 +4,16 @@ School module "Werken met relationele databases" (see the original
 `Concept B3 … v0.43.pdf`, `vragen b3.docx` and `eindopracht.txt`, kept
 as-is). The runnable part is the `reis` (travel) final-assignment database.
 
+## What the assignment was
+
+Module B3 "Werken met relationele databases" (reader:
+`Concept B3 … v0.43.pdf`, prerequisite for B4): exercises 1–9 build
+and query a `Voetbal` database (primary keys, COUNT, joins, redundancy,
+a junction table, normalization) — answered in `vragen b3.docx` — and
+the final assignment on the `reis` travel database (questions a–c in
+`eindopracht.txt`, answered with JOIN queries against `reis.sql`:
+trips per customer, travelers to a destination, passengers per trip).
+
 ## Stack after modernization
 
 - MySQL 8.0 via `docker-compose.yml` (project `B3`, service `mysql`,
